@@ -23,9 +23,10 @@ git push                # 推送到 GitHub
 | 日期 | 做的事 |
 | --- | --- |
 | 2026-12-24 | 注册登录 GitHub，创建 hello-github，写好第一版 README |
+| 2026-12-24 | 本地 clone 仓库、配置 SSH 443 通道，成功 push 了 .gitignore |
 
 ## 待办
 
-- [ ] 本地 clone 下来，改一个文件再 push
+- [x] 本地 clone 下来，改一个文件再 push
 - [ ] 新建分支，试试 Pull Request
 - [ ] 用 GitHub Pages 发布一个静态网页
